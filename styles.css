@@ -29,7 +29,7 @@ h3 { font-size:1.2rem; }
 .portrait { min-height:400px; border-radius:2px; overflow:hidden; box-shadow:13px 13px 0 var(--sand); background:var(--green); }
 .portrait img { display:block; width:100%; height:100%; min-height:400px; object-fit:cover; object-position:47% 57%; }
 .band { background:var(--sand); padding:27px 0; }
-.facts { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
 .fact { display:flex; gap:12px; align-items:flex-start; }
 .fact b { display:block; font-size:.96rem; } .fact span { color:var(--soft-ink); font-size:.88rem; }
 .dot { width:9px; height:9px; border-radius:50%; background:var(--coral); margin-top:8px; flex:0 0 auto; }
